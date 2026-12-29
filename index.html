@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<title>Lawand Shevan</title>
+<meta name="claude:search" content="Persönliche Portfolio-Webseite von Lawand Shevan auf Deutsch. Zeigt das Übungsprojekt KI-Qualitätsassistent in Karten mit Prozessmodell, Testergebnis, Dashboard und Nutzenrechnung, dazu Kenntnisse, Werdegang, Vorgehen und Kontakt. Dunkelgrüner Kopfbereich mit Raster und Schreibmaschinen-Zeile. Einige Angaben folgen noch.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Inter;src:url(schrift/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--deep:#123c40;--mid:#286367;--ink:#20282b;--line:#dce7e5;--card:#f5f8f7;--band:#f7faf9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:75px}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:16px/1.65 Inter,system-ui,"Segoe UI",sans-serif;overflow-x:clip}
+.w{width:min(1180px,90%);margin:auto}
+a{color:var(--mid);text-underline-offset:4px}
+:focus-visible{outline:3px solid #5fa9ad;outline-offset:3px}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
+header{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:4px 24px;min-height:74px}
+header a{text-decoration:none;color:var(--ink);font-weight:500;font-size:14px}
+header .brand{font-size:18.4px;font-weight:650;letter-spacing:-.04em;color:var(--deep);flex:none}
+nav{display:flex;gap:21px}nav a{padding-block:8px;flex:none}nav a:hover{color:var(--mid);text-decoration:underline}
+header .cv{border:1px solid var(--line);border-radius:5px;padding:4px 11px;color:var(--mid);font-weight:550;flex:none}
+.hero{color:#fff;background:linear-gradient(#ffffff14 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,#ffffff14 1px,transparent 1px) 0 0/44px 44px,var(--deep)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) 215px;gap:62px;align-items:center;padding-block:72px}
+.focus{font-size:15.7px;font-weight:550;color:var(--line)}
+h1{font-size:clamp(56px,10.2vw,122px);line-height:.96;letter-spacing:-.05em;font-weight:600;margin:8px 0 19px}
+.type{display:flex;align-items:center;gap:12px;min-height:64px;margin-bottom:12px;color:var(--line)}
+.type p{flex:1;font-size:clamp(20px,2.45vw,28px);line-height:1.3;font-weight:600}
+.type i{display:inline-block;width:.42em;height:1.05em;margin-left:4px;background:var(--line);vertical-align:-.15em}
+.type button{flex:none;width:32px;height:32px;border:1px solid var(--line);border-radius:5px;background:none;color:var(--line);font:600 12px Inter,sans-serif;cursor:pointer}
+.actions{display:flex;flex-wrap:wrap;gap:11px}
+.actions>*{border:1px solid var(--line);border-radius:5px;padding:9px 16px;font-size:14.4px;font-weight:600;color:#fff;text-decoration:none}
+.actions .p{background:#fff;color:var(--deep)}.actions .gap{border-style:dashed;font-weight:500}
+.photo{aspect-ratio:1/1.03;border-radius:8px;background:var(--line);color:var(--deep);display:grid;place-items:end center;overflow:hidden;position:relative}
+.photo svg{width:100%;display:block}.photo span{position:absolute;inset:auto 0 10px;text-align:center;font-size:14px;font-weight:600;color:#fff}
+.stages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #ffffff38}
+.stages li{display:flex;justify-content:space-between;padding:15px 13px;font-size:14.4px;font-weight:600;color:var(--line)}.stages li+li{border-left:1px solid #ffffff38}
+section{padding-block:82px}.band{background:var(--band);border-block:1px solid var(--line)}
+h2{font-size:clamp(38px,5.28vw,60px);line-height:1.12;letter-spacing:-.05em;font-weight:600;color:var(--deep)}
+h2+*:not(.right){margin-top:41px}
+h3{font-size:18px;line-height:1.12;letter-spacing:-.018em;font-weight:600;color:var(--deep);margin-bottom:10px}
+.projects{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.card{border:1px solid var(--line);border-radius:6px;padding:26px;display:flex;flex-direction:column}
+.projects .card{border-left:2px solid var(--mid);grid-column:span 3}
+.projects .big{grid-column:span 4;background:var(--card);padding-block:40px}.projects .side{grid-column:span 2}
+.big h3{font-size:clamp(25px,3.05vw,34px);letter-spacing:-.042em}.big p+p{margin-top:10px}
+.kind{font-size:13.4px;font-weight:600;color:var(--mid);margin-bottom:6px}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:18px}.stack li{border:1px solid var(--line);border-radius:3px;padding:3px 7px;font-size:13px;line-height:1.45;font-weight:550;color:var(--deep)}
+.see{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:8px}
+.see button{border:0;background:none;padding:7px 0;font:550 16px/1.65 Inter,sans-serif;color:var(--mid);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px}
+.intro{font-size:clamp(18px,2.06vw,22px)}
+.todo{border:1px dashed var(--mid);border-radius:6px;padding:16px 18px;background:#fff}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.skills .card{background:var(--card)}
+.role{border-top:1px solid var(--line);padding-block:20px}.role .date{font-size:14.4px;color:var(--mid);margin-bottom:7px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));counter-reset:s}
+.steps li{position:relative;border-top:1px solid var(--line);padding:18px 12px 24px 43px;counter-increment:s}
+.steps li::before{content:"0" counter(s);position:absolute;left:6px;top:15px;font-size:13.5px;font-weight:550;color:var(--mid)}
+footer{background:var(--deep);color:#fff;padding-block:61px}footer h2{color:#fff}
+.contacts{display:flex;flex-wrap:wrap;gap:10px 22px}.contacts span{border-bottom:1px dashed #fff}
+footer small{display:block;margin-top:36px;font-size:13px;color:var(--line)}footer a{color:inherit}
+dialog{width:min(96vw,1700px);max-width:none;max-height:94vh;padding:16px;border:0;border-radius:8px}dialog::backdrop{background:#0a2224d9}
+dialog button{font:600 15px Inter,sans-serif;padding:11px 18px;border:1px solid var(--mid);background:#fff;color:var(--deep);border-radius:5px;margin-bottom:12px;cursor:pointer}
+dialog div{overflow:auto}dialog img{display:block;min-width:900px;width:100%}
+@media(max-width:860px){header .w{flex-wrap:wrap;padding-block:12px 4px}nav{order:3;width:100%;overflow-x:auto}html{scroll-padding-top:100px}
+.projects .card,.projects .big,.projects .side{grid-column:1/-1}.split{grid-template-columns:minmax(0,1fr)}.skills,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}section{padding-block:60px}}
+@media(max-width:680px){.top{grid-template-columns:minmax(0,1fr);gap:36px;padding-block:48px}.photo{width:190px}.stages{grid-template-columns:repeat(2,minmax(0,1fr))}.stages li:nth-child(3){border-left:0}.stages li:nth-child(n+3){border-top:1px solid #ffffff38}}
+@media(max-width:560px){.skills,.steps{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><div class="w"><a class="brand" href="#start">Lawand Shevan</a><nav aria-label="Hauptmenü"><a href="#projekte">Projekte</a><a href="#ueber">Über mich</a><a href="#kenntnisse">Kenntnisse</a><a href="#werdegang">Werdegang</a><a href="#vorgehen">Vorgehen</a></nav><a class="cv" href="#kontakt">Kontakt</a></div></header>
+<main>
+<div class="hero" id="start"><div class="w">
+<div class="top"><div><p class="focus">Prozesse · Anforderungen · KI in der Qualität</p><h1>Lawand<br>Shevan</h1>
+<div class="type"><p><span id="line">Ich modelliere Prozesse.</span><i aria-hidden="true"></i></p><button id="pause" type="button" aria-label="Animation anhalten">II</button></div>
+<div class="actions"><a class="p" href="#projekte">Projekt ansehen</a><span class="gap">Lebenslauf (PDF) folgt</span></div></div>
+<div class="photo"><svg viewBox="0 0 200 206" aria-hidden="true"><circle cx="100" cy="82" r="36" fill="#286367"/><path d="M24 206c0-50 34-76 76-76s76 26 76 76z" fill="#286367"/></svg></div></div>
+<ul class="stages"><li>Prozess <span aria-hidden="true">↘</span></li><li>Anforderungen <span aria-hidden="true">↘</span></li><li>Prototyp <span aria-hidden="true">↘</span></li><li>Test <span aria-hidden="true">↘</span></li></ul>
+</div></div>
+
+<section id="projekte"><div class="w"><h2>Projekte</h2><div class="projects">
+<article class="card big"><p class="kind">Eigenes Übungsprojekt</p><h3>KI-Qualitätsassistent</h3><p>Meldet ein Mitarbeiter eine Delle oder einen Kratzer im Blech, sucht der KI-Agent ähnliche frühere Fälle und schätzt den Fehler ein. Bei klaren Fällen macht er einen Vorschlag, unklare gibt er ohne Vorschlag weiter. Die Entscheidung trifft immer der Ingenieur.</p><p>Szenario, Meldungen und Zeiten sind erfunden oder angenommen und stammen aus keinem Unternehmen.</p><ul class="stack"><li>n8n</li><li>Gemini</li><li>SAP Signavio</li><li>Power BI</li></ul></article>
+<article class="card side"><h3>Prototyp</h3><p>Die Meldung kommt über einen Chat. Der Agent liest ein Archiv mit 40 Fällen, nennt die drei ähnlichsten und fragt nach, wenn Angaben fehlen. Nach der Freigabe wird der Fall gespeichert.</p><ul class="stack"><li>n8n</li><li>Gemini</li><li>Chat</li></ul></article>
+<article class="card"><h3>Prozessmodell</h3><p>Den Ablauf habe ich vor und nach dem Einsatz des Agenten modelliert. Mit angenommenen Zeiten und 1.200 Fällen im Jahr sinkt der Aufwand von 1.320 auf 560 Stunden.</p><ul class="stack"><li>SAP Signavio</li><li>BPMN</li></ul><div class="see"><button type="button" data-img="ist-prozess" data-alt="Ist-Prozess: Fehler melden, ähnliche Fälle suchen, Entscheidung treffen, Fall dokumentieren">Ist-Prozess ↗</button><button type="button" data-img="soll-prozess" data-alt="Soll-Prozess: Der KI-Agent sucht ähnliche Fälle und schätzt ein, das Qualitätsmanagement gibt frei oder entscheidet selbst, der Agent dokumentiert">Soll-Prozess ↗</button></div></article>
+<article class="card"><h3>Test und Dashboard</h3><p>Von 50 Testmeldungen sind 44 ausgewertet. Bei den 36 klaren Fällen stimmte die Fehlerart immer, der Vorschlag 35-mal. Seine eigene Sicherheit schätzte der Agent in sieben klaren Fällen falsch ein.</p><ul class="stack"><li>Power BI</li><li>Excel</li></ul><div class="see"><button type="button" data-img="dashboard" data-alt="Power-BI-Dashboard mit Status der 50 Testfälle, Ergebnis je Prüfmerkmal und Liste der Abweichungen">Dashboard ↗</button></div></article>
+<article class="card"><h3>Lastenheft</h3><p>Es legt fest, was der Agent können muss und was er nicht darf. Die Ziele sind messbar, zum Beispiel mindestens 32 von 40 Fehlerarten richtig. Freigeben darf er nie selbst.</p><ul class="stack"><li>Anforderungen</li><li>Abnahmekriterien</li></ul></article>
+<article class="card"><h3>Nutzenrechnung</h3><p>Ein klarer Fall dauert rund 19 statt 66 Minuten. Das ergibt rund 4.800 € Nutzen im Monat, 15.000 € für die Einführung rechnen sich nach gut drei Monaten. Alle Werte sind Annahmen.</p><ul class="stack"><li>Business Case</li></ul></article>
+</div></div></section>
+
+<section class="band" id="ueber"><div class="w split"><h2>Über mich</h2><p class="right intro">Text folgt.</p></div></section>
+
+<section id="kenntnisse"><div class="w"><h2>Kenntnisse</h2><div class="skills" id="skills"></div></div></section>
+
+<section class="band" id="werdegang"><div class="w split"><h2>Werdegang</h2><div class="right"><article class="role"><h3>Berufliche Stationen</h3><p>Folgen.</p></article><article class="role"><h3>Studium</h3><p>Folgt.</p></article></div></div></section>
+
+<section id="vorgehen"><div class="w"><h2>So gehe ich vor</h2><ol class="steps" id="steps"></ol></div></section>
+</main>
+<footer id="kontakt"><div class="w"><h2>Kontakt</h2><div class="contacts"><span>E-Mail folgt</span><span>LinkedIn folgt</span><span>Lebenslauf (PDF) folgt</span></div><small>Datensatz im Projekt: Buscema, Terzi, Tastle (2010), Steel Plates Faults, UCI Machine Learning Repository, <a href="https://doi.org/10.24432/C5J88N">DOI 10.24432/C5J88N</a>, CC BY 4.0</small></div></footer>
+<dialog aria-label="Bild vergrößert"><button type="button">Schließen</button><div><img alt=""></div></dialog>
+<script>{
+const $=s=>document.querySelector(s);
+$('#skills').innerHTML=[['Prozessmodellierung','Ist- und Soll-Prozesse in BPMN, Prozesslandkarte und Aufwandsberechnung in SAP Signavio.'],['Anforderungen','Lastenheft mit messbaren Zielen und klaren Grenzen für das System.'],['KI-Agenten','Agent in n8n mit Sprachmodell, eigenem Fallarchiv, Rückfragen und Freigabe durch den Menschen.'],['Testen','Testfälle mit Musterlösung anlegen, Ergebnisse vergleichen und Abweichungen auswerten.'],['Datenauswertung','Dashboard in Power BI, Testdaten und Auswertung in Excel.'],['Wirtschaftlichkeit','Zeitersparnis, Betriebskosten und Amortisation berechnen, auch für den schlechteren Fall.']].map(([a,b])=>`<article class="card"><h3>${a}</h3><p>${b}</p></article>`).join('');
+$('#steps').innerHTML=[['Prozess aufnehmen','Ablauf beschreiben und die Stelle finden, die am meisten Zeit kostet.'],['Soll-Prozess festlegen','Klären, was die KI übernimmt und was beim Menschen bleibt.'],['Anforderungen schreiben','Ziele so formulieren, dass man sie später prüfen kann.'],['Daten vorbereiten','Archiv und Testfälle getrennt anlegen.'],['Prototyp bauen','Klein anfangen und Schritt für Schritt erweitern.'],['Testen','Antworten mit der Musterlösung vergleichen.'],['Nutzen rechnen','Zeit und Kosten gegenüberstellen.'],['Verbessern','Aus den Fehlern die nächsten Schritte ableiten.']].map(([a,b])=>`<li><h3>${a}</h3><p>${b}</p></li>`).join('');
+const T=['Ich modelliere Prozesse.','Ich schreibe Anforderungen.','Ich baue KI-Agenten in n8n.','Ich teste mit Musterlösungen.'],el=$('#line'),pb=$('#pause');
+let t=0,n=T[0].length,back=true,run=!matchMedia('(prefers-reduced-motion:reduce)').matches,timer;
+const show=()=>{pb.textContent=run?'II':'▶';pb.setAttribute('aria-label',run?'Animation anhalten':'Animation starten')};
+const tick=()=>{if(!run)return;let w=back?28:62;n+=back?-1:1;
+ if(n<=4&&back){back=false;t=(t+1)%T.length}
+ el.textContent=T[t].slice(0,n);if(!back&&n>=T[t].length){back=true;w=2200}
+ timer=setTimeout(tick,w)};
+pb.onclick=()=>{run=!run;clearTimeout(timer);show();if(run)tick();else{n=T[t].length;back=true;el.textContent=T[t]}};
+show();timer=setTimeout(tick,2200);
+const d=$('dialog'),g=d.querySelector('img');
+for(const b of document.querySelectorAll('[data-img]'))b.onclick=()=>{g.src='bilder/'+b.dataset.img+'.png';g.alt=b.dataset.alt;d.showModal()};
+d.onclick=e=>{if(e.target===d||e.target.tagName==='BUTTON')d.close()};
+}</script></body></html>
