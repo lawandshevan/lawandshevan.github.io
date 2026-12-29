@@ -1,14 +1,15 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8">
 <title>Lawand Shevan</title>
-<meta name="claude:search" content="Persönliche Portfolio-Webseite von Lawand Shevan auf Deutsch. Zeigt das Übungsprojekt KI-Qualitätsassistent in Karten mit Prozessmodell, Testergebnis, Dashboard und Nutzenrechnung, dazu Kenntnisse, Werdegang, Vorgehen und Kontakt. Dunkelgrüner Kopfbereich mit Raster und Schreibmaschinen-Zeile. Einige Angaben folgen noch.">
+
+<meta name="description" content="Lawand Shevan: Prozessmanagement, Anforderungsmanagement und KI. Projekte, Werdegang und Kontakt.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex">
+
 <style>
 @font-face{font-family:Inter;src:url(schrift/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
 :root{--deep:#123c40;--mid:#286367;--ink:#20282b;--line:#dce7e5;--card:#f5f8f7;--band:#f7faf9}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:75px}
+html{scroll-behavior:smooth;scroll-padding-top:95px}
 body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:16px/1.65 Inter,system-ui,"Segoe UI",sans-serif;overflow-x:clip}
 .w{width:min(1180px,90%);margin:auto}
 a{color:var(--mid);text-underline-offset:4px}
@@ -21,20 +22,19 @@ header .brand{font-size:18.4px;font-weight:650;letter-spacing:-.04em;color:var(-
 nav{display:flex;gap:21px}nav a{padding-block:8px;flex:none}nav a:hover{color:var(--mid);text-decoration:underline}
 header .cv{border:1px solid var(--line);border-radius:5px;padding:4px 11px;color:var(--mid);font-weight:550;flex:none}
 .hero{color:#fff;background:linear-gradient(#ffffff14 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,#ffffff14 1px,transparent 1px) 0 0/44px 44px,var(--deep)}
-.top{display:grid;grid-template-columns:minmax(0,1fr) 215px;gap:62px;align-items:center;padding-block:72px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) clamp(112px,21vw,280px);gap:clamp(32px,6vw,80px);align-items:center;padding-block:72px}
 .focus{font-size:15.7px;font-weight:550;color:var(--line)}
-h1{font-size:clamp(56px,10.2vw,122px);line-height:.96;letter-spacing:-.05em;font-weight:600;margin:8px 0 19px}
+h1 br{display:none}h1{white-space:nowrap;font-size:clamp(56px,8.1vw,106px);line-height:.96;letter-spacing:-.05em;font-weight:600;margin:8px 0 19px}
 .type{display:flex;align-items:center;gap:12px;min-height:64px;margin-bottom:12px;color:var(--line)}
 .type p{flex:1;font-size:clamp(20px,2.45vw,28px);line-height:1.3;font-weight:600}
 .type i{display:inline-block;width:.42em;height:1.05em;margin-left:4px;background:var(--line);vertical-align:-.15em}
 .type button{flex:none;width:32px;height:32px;border:1px solid var(--line);border-radius:5px;background:none;color:var(--line);font:600 12px Inter,sans-serif;cursor:pointer}
 .actions{display:flex;flex-wrap:wrap;gap:11px}
 .actions>*{border:1px solid var(--line);border-radius:5px;padding:9px 16px;font-size:14.4px;font-weight:600;color:#fff;text-decoration:none}
-.actions .p{background:#fff;color:var(--deep)}.actions .gap{border-style:dashed;font-weight:500}
-.photo{aspect-ratio:1/1.03;border-radius:8px;background:var(--line);color:var(--deep);display:grid;place-items:end center;overflow:hidden;position:relative}
-.photo svg{width:100%;display:block}.photo span{position:absolute;inset:auto 0 10px;text-align:center;font-size:14px;font-weight:600;color:#fff}
+.actions .p{background:#fff;color:var(--deep)}
+.photo{display:block;width:100%;height:auto;border-radius:8px}
 .stages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #ffffff38}
-.stages li{display:flex;justify-content:space-between;padding:15px 13px;font-size:14.4px;font-weight:600;color:var(--line)}.stages li+li{border-left:1px solid #ffffff38}
+.stages a{display:flex;justify-content:space-between;gap:8px;height:100%;padding:15px 13px;font-size:14.4px;line-height:1.4;font-weight:600;color:var(--line);text-decoration:none}.stages a:hover{background:#ffffff14}.stages li+li{border-left:1px solid #ffffff38}
 section{padding-block:82px}.band{background:var(--band);border-block:1px solid var(--line)}
 h2{font-size:clamp(38px,5.28vw,60px);line-height:1.12;letter-spacing:-.05em;font-weight:600;color:var(--deep)}
 h2+*:not(.right){margin-top:41px}
@@ -44,64 +44,90 @@ h3{font-size:18px;line-height:1.12;letter-spacing:-.018em;font-weight:600;color:
 .projects .card{border-left:2px solid var(--mid);grid-column:span 3}
 .projects .big{grid-column:span 4;background:var(--card);padding-block:40px}.projects .side{grid-column:span 2}
 .big h3{font-size:clamp(25px,3.05vw,34px);letter-spacing:-.042em}.big p+p{margin-top:10px}
+.detail{font-size:clamp(25px,3.05vw,34px);letter-spacing:-.042em;margin:56px 0 24px}.projects .third{grid-column:span 2}
 .kind{font-size:13.4px;font-weight:600;color:var(--mid);margin-bottom:6px}
 .stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:18px}.stack li{border:1px solid var(--line);border-radius:3px;padding:3px 7px;font-size:13px;line-height:1.45;font-weight:550;color:var(--deep)}
 .see{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:8px}
+.see a{padding:7px 0;font-weight:550}
 .see button{border:0;background:none;padding:7px 0;font:550 16px/1.65 Inter,sans-serif;color:var(--mid);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px}
-.intro{font-size:clamp(18px,2.06vw,22px)}
-.todo{border:1px dashed var(--mid);border-radius:6px;padding:16px 18px;background:#fff}
+.intro p+p{margin-top:18px}.intro{font-size:clamp(18px,2.06vw,22px)}
 .skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.skills .card{background:var(--card)}
+.proof{margin-top:auto;padding-top:14px}.proof a{color:var(--mid);text-underline-offset:4px}
+.more{margin-top:26px}.more b{font-weight:600;color:var(--deep)}
+.sub{margin:34px 0 12px;font-size:20px}.brief{list-style:none;margin:0;padding:0}.brief li{display:flex;justify-content:space-between;gap:4px 24px;border-top:1px solid var(--line);padding-block:13px}.brief .date{flex:none;font-size:14.4px;color:var(--mid)}@media(max-width:900px){.brief li{flex-direction:column}}
 .role{border-top:1px solid var(--line);padding-block:20px}.role .date{font-size:14.4px;color:var(--mid);margin-bottom:7px}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));counter-reset:s}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));counter-reset:s}
 .steps li{position:relative;border-top:1px solid var(--line);padding:18px 12px 24px 43px;counter-increment:s}
 .steps li::before{content:"0" counter(s);position:absolute;left:6px;top:15px;font-size:13.5px;font-weight:550;color:var(--mid)}
 footer{background:var(--deep);color:#fff;padding-block:61px}footer h2{color:#fff}
-.contacts{display:flex;flex-wrap:wrap;gap:10px 22px}.contacts span{border-bottom:1px dashed #fff}
+.contacts{display:flex;flex-wrap:wrap;gap:10px 22px}
 footer small{display:block;margin-top:36px;font-size:13px;color:var(--line)}footer a{color:inherit}
 dialog{width:min(96vw,1700px);max-width:none;max-height:94vh;padding:16px;border:0;border-radius:8px}dialog::backdrop{background:#0a2224d9}
 dialog button{font:600 15px Inter,sans-serif;padding:11px 18px;border:1px solid var(--mid);background:#fff;color:var(--deep);border-radius:5px;margin-bottom:12px;cursor:pointer}
 dialog div{overflow:auto}dialog img{display:block;min-width:900px;width:100%}
+@media(max-width:900px){h1{white-space:normal;font-size:clamp(56px,10.2vw,92px)}h1 br{display:inline}}
 @media(max-width:860px){header .w{flex-wrap:wrap;padding-block:12px 4px}nav{order:3;width:100%;overflow-x:auto}html{scroll-padding-top:100px}
-.projects .card,.projects .big,.projects .side{grid-column:1/-1}.split{grid-template-columns:minmax(0,1fr)}.skills,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}section{padding-block:60px}}
-@media(max-width:680px){.top{grid-template-columns:minmax(0,1fr);gap:36px;padding-block:48px}.photo{width:190px}.stages{grid-template-columns:repeat(2,minmax(0,1fr))}.stages li:nth-child(3){border-left:0}.stages li:nth-child(n+3){border-top:1px solid #ffffff38}}
+.projects .card,.projects .big,.projects .side,.projects .third{grid-column:1/-1}.split{grid-template-columns:minmax(0,1fr)}.skills,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}section{padding-block:60px}}
+@media(max-width:680px){.top{grid-template-columns:minmax(0,1fr);gap:36px;padding-block:48px}.photo{width:112px}.stages{grid-template-columns:repeat(2,minmax(0,1fr))}.stages li:nth-child(3){border-left:0}.stages li:nth-child(n+3){border-top:1px solid #ffffff38}}
 @media(max-width:560px){.skills,.steps{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header><div class="w"><a class="brand" href="#start">Lawand Shevan</a><nav aria-label="Hauptmenü"><a href="#projekte">Projekte</a><a href="#ueber">Über mich</a><a href="#kenntnisse">Kenntnisse</a><a href="#werdegang">Werdegang</a><a href="#vorgehen">Vorgehen</a></nav><a class="cv" href="#kontakt">Kontakt</a></div></header>
 <main>
 <div class="hero" id="start"><div class="w">
-<div class="top"><div><p class="focus">Prozesse · Anforderungen · KI in der Qualität</p><h1>Lawand<br>Shevan</h1>
-<div class="type"><p><span id="line">Ich modelliere Prozesse.</span><i aria-hidden="true"></i></p><button id="pause" type="button" aria-label="Animation anhalten">II</button></div>
-<div class="actions"><a class="p" href="#projekte">Projekt ansehen</a><span class="gap">Lebenslauf (PDF) folgt</span></div></div>
-<div class="photo"><svg viewBox="0 0 200 206" aria-hidden="true"><circle cx="100" cy="82" r="36" fill="#286367"/><path d="M24 206c0-50 34-76 76-76s76 26 76 76z" fill="#286367"/></svg></div></div>
-<ul class="stages"><li>Prozess <span aria-hidden="true">↘</span></li><li>Anforderungen <span aria-hidden="true">↘</span></li><li>Prototyp <span aria-hidden="true">↘</span></li><li>Test <span aria-hidden="true">↘</span></li></ul>
+<div class="top"><div><p class="focus">Requirements Engineering · Prozessmanagement · KI</p><h1>Lawand <br>Shevan</h1>
+<div class="type"><p><span id="line">Ich übersetze Anforderungen in klare Prozesse.</span><i aria-hidden="true"></i></p><button id="pause" type="button" aria-label="Animation anhalten">II</button></div>
+<div class="actions"><a class="p" href="#projekte">Projekte ansehen</a><a href="lebenslauf/Lebenslauf_Lawand_Shevan.pdf">Lebenslauf (PDF)</a><a href="#zertifikate">Zertifikate</a></div></div>
+<img class="photo" src="bilder/foto.jpg" width="640" height="660" alt="Porträt von Lawand Shevan"></div>
+<ul class="stages"><li><a href="#kenntnisse">Requirements Engineering <span aria-hidden="true">↘</span></a></li><li><a href="#kenntnisse">KI-Automatisierung <span aria-hidden="true">↘</span></a></li><li><a href="#kenntnisse">Business Intelligence <span aria-hidden="true">↘</span></a></li><li><a href="#kenntnisse">Business Case &amp; ROI <span aria-hidden="true">↘</span></a></li></ul>
 </div></div>
 
 <section id="projekte"><div class="w"><h2>Projekte</h2><div class="projects">
-<article class="card big"><p class="kind">Eigenes Übungsprojekt</p><h3>KI-Qualitätsassistent</h3><p>Meldet ein Mitarbeiter eine Delle oder einen Kratzer im Blech, sucht der KI-Agent ähnliche frühere Fälle und schätzt den Fehler ein. Bei klaren Fällen macht er einen Vorschlag, unklare gibt er ohne Vorschlag weiter. Die Entscheidung trifft immer der Ingenieur.</p><p>Szenario, Meldungen und Zeiten sind erfunden oder angenommen und stammen aus keinem Unternehmen.</p><ul class="stack"><li>n8n</li><li>Gemini</li><li>SAP Signavio</li><li>Power BI</li></ul></article>
-<article class="card side"><h3>Prototyp</h3><p>Die Meldung kommt über einen Chat. Der Agent liest ein Archiv mit 40 Fällen, nennt die drei ähnlichsten und fragt nach, wenn Angaben fehlen. Nach der Freigabe wird der Fall gespeichert.</p><ul class="stack"><li>n8n</li><li>Gemini</li><li>Chat</li></ul></article>
+<article class="card big" id="p-ki"><p class="kind">Eigenes Übungsprojekt</p><h3>KI-Qualitätsassistent</h3><p>Meldet ein Mitarbeiter eine Delle oder einen Kratzer im Blech, sucht der KI-Agent ähnliche frühere Fälle und schätzt den Fehler ein. Bei klaren Fällen macht er einen Vorschlag, unklare gibt er ohne Vorschlag weiter. Die Entscheidung trifft immer der Ingenieur.</p><p>Szenario, Meldungen und Zeiten sind erfunden oder angenommen und stammen aus keinem Unternehmen.</p><ul class="stack"><li>n8n</li><li>Gemini</li><li>SAP Signavio</li><li>Power BI</li></ul></article>
+<article class="card side" id="p-bmw"><p class="kind">FEV EVA, Projekt für BMW</p><h3>Status-Tracking für Anforderungen</h3><p>Im Projekt zur BMW-Batteriezelle der 6. Generation habe ich ein Werkzeug entwickelt, das den Stand der Anforderungen sichtbar macht. Die Bearbeitungszeit sank um etwa 15 %.</p><ul class="stack"><li>Jira</li><li>Power BI</li></ul><div class="see"><a href="https://www.bmwgroup.com/de/unternehmen/neue-klasse/details-antrieb-der-6--generation.html">Zum BMW-Projekt ↗</a></div></article>
+<article class="card" id="p-kpi"><p class="kind">Signal Iduna Gruppe</p><h3>Kennzahlen für das Output-Reporting</h3><p>Ich habe ein Kennzahlensystem für Volumen, Kanäle, Digitalisierungsquote und Kosten entworfen und dazu ein Dashboard gebaut. Ein Fachkonzept beschreibt, wie die Daten über REST-APIs bereitgestellt werden.</p><ul class="stack"><li>Power BI</li><li>REST-API</li><li>Fachkonzept</li></ul></article>
+<article class="card" id="p-celonis"><p class="kind">Celonis Academy, Kurs an der TU Dortmund</p><h3>Process Mining mit Celonis</h3><p>Fallstudie zum Bestellprozess einer Pizzeria, von der Bestellung bis zur Zahlung. Die Übungsdaten umfassen 1.826 Bestellungen und zeigen 207 verschiedene Abläufe. So wird sichtbar, wo der Prozess Zeit und Geld verliert.</p><ul class="stack"><li>Celonis</li><li>Process Mining</li><li>Order-to-Cash</li></ul></article>
+<article class="card" id="p-master"><p class="kind">Masterarbeit, TU Dortmund, in Vorbereitung</p><h3>Was Unternehmen für verantwortungsvolle KI brauchen</h3><p>Seit 2025 verlangt die EU-KI-Verordnung, dass Beschäftigte ausreichend KI-Kompetenz haben. Mit Experteninterviews untersuche ich, was Unternehmen dafür fehlt. Ergebnis soll ein Anforderungskatalog für Großunternehmen und Mittelstand sein.</p><ul class="stack"><li>EU-KI-Verordnung</li><li>Experteninterviews</li><li>KI-Kompetenz</li></ul></article>
+<article class="card" id="p-mbse"><p class="kind">Bachelorarbeit, TU Braunschweig</p><h3>Innenräume autonomer Fahrzeuge modular aufbauen</h3><p>Ziel war eine Methode, die bei der Entscheidung hilft, wie man den Innenraum sinnvoll in Module aufteilt. Es geht um autonome Fahrzeuge, die sich auch nach der Produktion an ihren Einsatz anpassen lassen, zum Beispiel für Personen oder Güter.</p><ul class="stack"><li>MBSE</li><li>Systems Engineering</li><li>Modularisierung</li></ul></article>
+</div>
+<h3 class="detail">Der KI-Qualitätsassistent im Detail</h3>
+<div class="projects">
+<article class="card third"><h3>Prototyp</h3><p>Die Meldung kommt über einen Chat. Der Agent liest ein Archiv mit 40 Fällen, nennt die drei ähnlichsten und fragt nach, wenn Angaben fehlen. Nach der Freigabe wird der Fall gespeichert.</p><ul class="stack"><li>n8n</li><li>Gemini</li><li>Chat</li></ul></article>
+<article class="card third"><h3>Lastenheft</h3><p>Es legt fest, was der Agent können muss und was er nicht darf. Die Ziele sind messbar, zum Beispiel mindestens 32 von 40 Fehlerarten richtig. Freigeben darf er nie selbst.</p><ul class="stack"><li>Anforderungen</li><li>Abnahmekriterien</li></ul></article>
+<article class="card third"><h3>Nutzenrechnung</h3><p>Ein klarer Fall dauert rund 19 statt 66 Minuten. Das ergibt rund 4.800 € Nutzen im Monat, 15.000 € für die Einführung rechnen sich nach gut drei Monaten. Alle Werte sind Annahmen.</p><ul class="stack"><li>Business Case</li></ul></article>
 <article class="card"><h3>Prozessmodell</h3><p>Den Ablauf habe ich vor und nach dem Einsatz des Agenten modelliert. Mit angenommenen Zeiten und 1.200 Fällen im Jahr sinkt der Aufwand von 1.320 auf 560 Stunden.</p><ul class="stack"><li>SAP Signavio</li><li>BPMN</li></ul><div class="see"><button type="button" data-img="ist-prozess" data-alt="Ist-Prozess: Fehler melden, ähnliche Fälle suchen, Entscheidung treffen, Fall dokumentieren">Ist-Prozess ↗</button><button type="button" data-img="soll-prozess" data-alt="Soll-Prozess: Der KI-Agent sucht ähnliche Fälle und schätzt ein, das Qualitätsmanagement gibt frei oder entscheidet selbst, der Agent dokumentiert">Soll-Prozess ↗</button></div></article>
 <article class="card"><h3>Test und Dashboard</h3><p>Von 50 Testmeldungen sind 44 ausgewertet. Bei den 36 klaren Fällen stimmte die Fehlerart immer, der Vorschlag 35-mal. Seine eigene Sicherheit schätzte der Agent in sieben klaren Fällen falsch ein.</p><ul class="stack"><li>Power BI</li><li>Excel</li></ul><div class="see"><button type="button" data-img="dashboard" data-alt="Power-BI-Dashboard mit Status der 50 Testfälle, Ergebnis je Prüfmerkmal und Liste der Abweichungen">Dashboard ↗</button></div></article>
-<article class="card"><h3>Lastenheft</h3><p>Es legt fest, was der Agent können muss und was er nicht darf. Die Ziele sind messbar, zum Beispiel mindestens 32 von 40 Fehlerarten richtig. Freigeben darf er nie selbst.</p><ul class="stack"><li>Anforderungen</li><li>Abnahmekriterien</li></ul></article>
-<article class="card"><h3>Nutzenrechnung</h3><p>Ein klarer Fall dauert rund 19 statt 66 Minuten. Das ergibt rund 4.800 € Nutzen im Monat, 15.000 € für die Einführung rechnen sich nach gut drei Monaten. Alle Werte sind Annahmen.</p><ul class="stack"><li>Business Case</li></ul></article>
 </div></div></section>
 
-<section class="band" id="ueber"><div class="w split"><h2>Über mich</h2><p class="right intro">Text folgt.</p></div></section>
+<section class="band" id="ueber"><div class="w split"><h2>Über mich</h2><div class="right intro"><p>Ich begleite Prozesse von der ersten Anforderung bis zur getesteten Lösung. Ich nehme Abläufe auf, finde heraus, wo Zeit und Geld verloren gehen, und lege mit Fachbereich und IT fest, was eine Lösung leisten muss. Je nach Aufgabe reicht ein besserer Ablauf, ein Dashboard oder eine Schnittstelle, manchmal lohnt sich ein KI-Agent. Beim Einsatz von KI achte ich darauf, dass Ergebnisse überprüfbar sind und der Mensch die Entscheidung behält. Ob sich eine Lösung rechnet, zeige ich mit Kennzahlen und einem Business Case. Neue Werkzeuge probiere ich früh selbst aus.</p></div></div></section>
 
-<section id="kenntnisse"><div class="w"><h2>Kenntnisse</h2><div class="skills" id="skills"></div></div></section>
+<section id="kenntnisse"><div class="w"><h2>Kenntnisse</h2><div class="skills" id="skills"></div><p class="more"><b>Weitere Systeme:</b> SAP R/3, SAP CRM, Miro, MS Office<br><b>Sprachen:</b> Deutsch (Muttersprache), Englisch (B2)</p><h3 class="detail" id="zertifikate">Zertifikate und Weiterbildung</h3><div class="skills"><article class="card"><p class="kind">Celonis Academy</p><h3>Process Intelligence Fundamentals</h3><p>Prozessdaten in Celonis auswerten und Verbesserungsmöglichkeiten erkennen.</p><p class="proof"><a href="https://www.credly.com/badges/c32adaa0-ba58-49ca-b188-315e1101c2ee" target="_blank" rel="noopener">Nachweis ansehen ↗</a></p></article><article class="card"><p class="kind">TU Dortmund</p><h3>Data Literacy Zertifikat</h3><p>Datenauswertung, Statistik, Datenethik und Grundlagen der Künstlichen Intelligenz. Umfang: 15 Leistungspunkte.</p></article><article class="card"><p class="kind">Udemy</p><h3>Microsoft Power BI von A bis Z</h3><p>Onlinekurs mit 24 Stunden, mit Abschlussbescheinigung.</p><p class="proof"><a href="https://www.udemy.com/certificate/UC-4d4cbf8f-dfc6-4cc3-8ab5-28bb3d4668dc/" target="_blank" rel="noopener">Nachweis ansehen ↗</a></p></article></div><p class="more"><b>Interne Schulungen bei Signal Iduna:</b> Lean Management, Scrum-Projektmanagement</p></div></section>
 
-<section class="band" id="werdegang"><div class="w split"><h2>Werdegang</h2><div class="right"><article class="role"><h3>Berufliche Stationen</h3><p>Folgen.</p></article><article class="role"><h3>Studium</h3><p>Folgt.</p></article></div></div></section>
+<section class="band" id="werdegang"><div class="w split"><h2>Werdegang</h2><div class="right" id="roles"></div></div></section>
 
 <section id="vorgehen"><div class="w"><h2>So gehe ich vor</h2><ol class="steps" id="steps"></ol></div></section>
 </main>
-<footer id="kontakt"><div class="w"><h2>Kontakt</h2><div class="contacts"><span>E-Mail folgt</span><span>LinkedIn folgt</span><span>Lebenslauf (PDF) folgt</span></div><small>Datensatz im Projekt: Buscema, Terzi, Tastle (2010), Steel Plates Faults, UCI Machine Learning Repository, <a href="https://doi.org/10.24432/C5J88N">DOI 10.24432/C5J88N</a>, CC BY 4.0</small></div></footer>
+<footer id="kontakt"><div class="w"><h2>Kontakt</h2><div class="contacts"><a href="mailto:lawand.shevan@gmx.de">lawand.shevan@gmx.de</a><a href="https://www.linkedin.com/in/lawand-shevan">LinkedIn</a><a href="lebenslauf/Lebenslauf_Lawand_Shevan.pdf">Lebenslauf (PDF)</a></div><small>Datensatz im Projekt: Buscema, Terzi, Tastle (2010), Steel Plates Faults, UCI Machine Learning Repository, <a href="https://doi.org/10.24432/C5J88N">DOI 10.24432/C5J88N</a>, CC BY 4.0</small></div></footer>
 <dialog aria-label="Bild vergrößert"><button type="button">Schließen</button><div><img alt=""></div></dialog>
 <script>{
 const $=s=>document.querySelector(s);
-$('#skills').innerHTML=[['Prozessmodellierung','Ist- und Soll-Prozesse in BPMN, Prozesslandkarte und Aufwandsberechnung in SAP Signavio.'],['Anforderungen','Lastenheft mit messbaren Zielen und klaren Grenzen für das System.'],['KI-Agenten','Agent in n8n mit Sprachmodell, eigenem Fallarchiv, Rückfragen und Freigabe durch den Menschen.'],['Testen','Testfälle mit Musterlösung anlegen, Ergebnisse vergleichen und Abweichungen auswerten.'],['Datenauswertung','Dashboard in Power BI, Testdaten und Auswertung in Excel.'],['Wirtschaftlichkeit','Zeitersparnis, Betriebskosten und Amortisation berechnen, auch für den schlechteren Fall.']].map(([a,b])=>`<article class="card"><h3>${a}</h3><p>${b}</p></article>`).join('');
-$('#steps').innerHTML=[['Prozess aufnehmen','Ablauf beschreiben und die Stelle finden, die am meisten Zeit kostet.'],['Soll-Prozess festlegen','Klären, was die KI übernimmt und was beim Menschen bleibt.'],['Anforderungen schreiben','Ziele so formulieren, dass man sie später prüfen kann.'],['Daten vorbereiten','Archiv und Testfälle getrennt anlegen.'],['Prototyp bauen','Klein anfangen und Schritt für Schritt erweitern.'],['Testen','Antworten mit der Musterlösung vergleichen.'],['Nutzen rechnen','Zeit und Kosten gegenüberstellen.'],['Verbessern','Aus den Fehlern die nächsten Schritte ableiten.']].map(([a,b])=>`<li><h3>${a}</h3><p>${b}</p></li>`).join('');
-const T=['Ich modelliere Prozesse.','Ich schreibe Anforderungen.','Ich baue KI-Agenten in n8n.','Ich teste mit Musterlösungen.'],el=$('#line'),pb=$('#pause');
+$('#skills').innerHTML=[['Requirements Engineering','Anforderungen aufnehmen, abstimmen und so formulieren, dass man sie umsetzen und prüfen kann. Änderungen und Freigaben steuern.',['DOORS','CodeBeamer','Jira','Confluence','IREB']],
+['Prozessmanagement','Abläufe aufnehmen, modellieren und verbessern. Mit Daten zeigen, wo ein Prozess Zeit verliert.',['BPMN 2.0','SAP Signavio','Celonis']],
+['KI-Automatisierung','KI-Agenten entwerfen, an Daten anbinden und testen. Kritische Entscheidungen gibt immer ein Mensch frei.',['n8n','Gemini','Prompting']],
+['Business Intelligence','Kennzahlen festlegen, Daten auswerten und in Dashboards so zeigen, dass man danach handeln kann.',['Power BI','MySQL','Splunk','Excel']],
+['Systems Engineering','Technische Systeme in Modelle und Module zerlegen, vom Bedarf bis zum Test.',['MBSE','V-Modell','Automotive SPICE']],
+['Business Case & ROI','Nutzen, Kosten und Amortisation berechnen, bevor investiert wird. Auch für den schlechteren Fall.',['Nutzenrechnung','Kennzahlen','Szenarien']]].map(([a,b,t])=>`<article class="card"><h3>${a.replace('&','&amp;')}</h3><p>${b}</p><ul class="stack">${t.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+$('#roles').innerHTML=[['Prozessmanagement, Signal Iduna Gruppe, Dortmund','seit 01/2026','Kennzahlensystem und Power-BI-Dashboard für das zentrale Output-Reporting, Fachkonzept für Daten über REST-APIs, Moderation der Abstimmungen zwischen Fachbereichen, IT und externen Partnern.'],['Requirements Engineer, FEV EVA GmbH, München','07/2023 – 03/2025','Verantwortlich für das Anforderungsmanagement im BMW-Batteriezellprojekt der 6. Generation. Anforderungsprozess nach Methoden des Systems Engineering weiterentwickelt. Leitung des Anforderungsgremiums, Lastenhefte, Änderungsmanagement und Prüfung von Anforderungen auf Machbarkeit und Testbarkeit.'],['Projektsteuerung Fahrzeugentwicklung, AUDI AG, Ingolstadt','03/2022 – 09/2022 (Praktikum)','Datenbank zur Nachverfolgung technischer Änderungen eigenständig entworfen und die Abstimmrunden dazu geleitet. Statusberichte für die wöchentlichen Steuerkreise erstellt und bei Produktfreigaben mitgewirkt.']].map(([a,d,b])=>`<article class="role"><h3>${a.replace('&','&amp;')}</h3><p class="date">${d}</p><p>${b}</p></article>`).join('')
++[['Weitere Stationen',[['Unternehmensgründung und Betriebsleitung, eigener Gastronomiebetrieb','05/2016 – 06/2021'],['Finanzprozesse und Datenaufbereitung, Volkswagen Financial Services','11/2019 – 11/2021'],['IT-Service und Wissensmanagement, IAV','12/2021 – 03/2022']].reverse()],
+['Ausbildung',[['M. Sc. Wirtschaftsingenieurwesen, TU Dortmund','10/2025 – 06/2027'],['B. Sc. Maschinenbau, TU Braunschweig','10/2018 – 02/2023']]]].map(([h,r])=>`<h3 class="sub">${h}</h3><ul class="brief">${r.map(([a,d])=>`<li><span>${a.replace('&','&amp;')}</span><span class="date">${d}</span></li>`).join('')}</ul>`).join('');
+$('#steps').innerHTML=[['Ist-Analyse','Prozess mit den Fachbereichen aufnehmen, in BPMN modellieren und Engpässe mit Daten belegen.'],
+['Zielbild und Business Case','Soll-Prozess entwerfen, Kennzahlen festlegen und den Nutzen berechnen, bevor investiert wird.'],
+['Anforderungen','Anforderungen ermitteln, mit allen Beteiligten abstimmen, priorisieren und mit klaren Abnahmekriterien dokumentieren.'],
+['Prototyp','Die Lösung früh zeigen, Rückmeldungen der Anwender einholen und schrittweise ausbauen.'],
+['Test und Abnahme','Ergebnisse gegen die Anforderungen prüfen, Abweichungen bewerten und die Freigabe vorbereiten.'],
+['Erfolgsmessung und Optimierung','Wirkung mit Kennzahlen verfolgen und den Prozess laufend verbessern.']].map(([a,b])=>`<li><h3>${a}</h3><p>${b}</p></li>`).join('');
+const T=['Ich übersetze Anforderungen in klare Prozesse.','Ich automatisiere Abläufe mit KI-Agenten.','Ich mache Prozesse mit Daten messbar.'],el=$('#line'),pb=$('#pause');
 let t=0,n=T[0].length,back=true,run=!matchMedia('(prefers-reduced-motion:reduce)').matches,timer;
 const show=()=>{pb.textContent=run?'II':'▶';pb.setAttribute('aria-label',run?'Animation anhalten':'Animation starten')};
 const tick=()=>{if(!run)return;let w=back?28:62;n+=back?-1:1;
