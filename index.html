@@ -71,6 +71,17 @@ dialog div{overflow:auto}dialog img{display:block;min-width:900px;width:100%}
 .projects .card,.projects .big,.projects .side,.projects .third{grid-column:1/-1}.split{grid-template-columns:minmax(0,1fr)}.skills,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}section{padding-block:60px}}
 @media(max-width:680px){.top{grid-template-columns:minmax(0,1fr);gap:36px;padding-block:48px}.photo{width:112px}.stages{grid-template-columns:repeat(2,minmax(0,1fr))}.stages li:nth-child(3){border-left:0}.stages li:nth-child(n+3){border-top:1px solid #ffffff38}}
 @media(max-width:560px){.skills,.steps{grid-template-columns:minmax(0,1fr)}}
+.case h2{color:#fff}.case .kind{color:var(--line)}.case .lead{max-width:760px;font-size:clamp(18px,2.06vw,22px);margin-top:22px}
+.facts{display:flex;flex-wrap:wrap;gap:14px 48px;margin-top:34px}.facts b{display:block;font-size:clamp(32px,4vw,46px);line-height:1.1;letter-spacing:-.04em;font-weight:600}.facts li{color:var(--line);font-size:14.4px}.facts b{color:#fff}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:44px}.tabs button{border:1px solid #ffffff59;border-radius:5px;background:none;color:#fff;font:600 14.4px Inter,sans-serif;padding:12px 15px;cursor:pointer}.tabs button:hover{background:#ffffff14}.tabs [aria-pressed=true]{background:#fff;color:var(--deep)}.tabs #mplay{margin-left:auto;min-width:44px}
+.map{margin-top:14px;border:1px solid #ffffff38;border-radius:8px;background:#0c2f33;overflow:hidden}.map svg{display:block;width:100%;height:auto}
+.map .e{fill:none;stroke:#5fa9ad;transition:opacity .3s}.map .e.hot{stroke:#ffa285}.map .off{opacity:.13}
+.map .n{transition:opacity .3s}.map .n.off{opacity:.3}.map .n rect{fill:var(--deep);stroke:#8fc4c6}.map .n.hot rect{stroke:#ffa285;stroke-width:2}.map text{fill:#fff;font:600 14px Inter,sans-serif;text-anchor:middle}.map .c{font-weight:500;font-size:13px;fill:var(--line)}
+.map .t{fill:#fff}.map .t.hot{fill:#ffa285}
+.read{display:grid;grid-template-columns:repeat(3,auto) minmax(0,1fr);gap:14px 40px;align-items:center;border-top:1px solid #ffffff38;padding:20px 24px}.read b{display:block;font-size:30px;line-height:1.15;letter-spacing:-.03em;font-weight:600}.read div{font-size:14px;color:var(--line)}.read b{color:#fff;white-space:nowrap}.read p{min-height:3.3em}
+.finds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:52px}.finds h3{color:#fff;font-size:21px;line-height:1.25}.finds h3{min-height:2.5em}.finds article{display:flex;flex-direction:column}.finds dl{margin:0 0 16px}.finds dt{font-size:14px;color:var(--line)}.finds dd{margin:3px 0 9px;display:flex;align-items:center;gap:9px;font-size:14.4px;font-weight:600;white-space:nowrap}.finds dd i{height:12px;border-radius:2px;background:#5fa9ad;flex:0 1 auto}.finds dd.hot i{background:#ffa285}.finds .idea{margin-top:auto;padding-top:14px}
+.case .note{margin-top:44px;padding-top:18px;border-top:1px solid #ffffff38;font-size:14px;color:var(--line)}.case .note a{color:#fff}
+@media(max-width:860px){.finds h3{min-height:0}.finds{grid-template-columns:minmax(0,1fr)}.read{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 16px;padding:18px 16px}.read p{grid-column:1/-1;min-height:6.6em}.read b{font-size:24px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header><div class="w"><a class="brand" href="#start">Lawand Shevan</a><nav aria-label="Hauptmenü"><a href="#projekte">Projekte</a><a href="#ueber">Über mich</a><a href="#kenntnisse">Kenntnisse</a><a href="#werdegang">Werdegang</a><a href="#vorgehen">Vorgehen</a></nav><a class="cv" href="#kontakt">Kontakt</a></div></header>
@@ -87,7 +98,7 @@ dialog div{overflow:auto}dialog img{display:block;min-width:900px;width:100%}
 <article class="card big" id="p-ki"><p class="kind">Eigenes Übungsprojekt</p><h3>KI-Qualitätsassistent</h3><p>Meldet ein Mitarbeiter eine Delle oder einen Kratzer im Blech, sucht der KI-Agent ähnliche frühere Fälle und schätzt den Fehler ein. Bei klaren Fällen macht er einen Vorschlag, unklare gibt er ohne Vorschlag weiter. Die Entscheidung trifft immer der Ingenieur.</p><p>Szenario, Meldungen und Zeiten sind erfunden oder angenommen und stammen aus keinem Unternehmen.</p><ul class="stack"><li>n8n</li><li>Gemini</li><li>SAP Signavio</li><li>Power BI</li></ul></article>
 <article class="card side" id="p-bmw"><p class="kind">FEV EVA, Projekt für BMW</p><h3>Status-Tracking für Anforderungen</h3><p>Im Projekt zur BMW-Batteriezelle der 6. Generation habe ich ein Werkzeug entwickelt, das den Stand der Anforderungen sichtbar macht. Die Bearbeitungszeit sank um etwa 15 %.</p><ul class="stack"><li>Jira</li><li>Power BI</li></ul><div class="see"><a href="https://www.bmwgroup.com/de/unternehmen/neue-klasse/details-antrieb-der-6--generation.html">Zum BMW-Projekt ↗</a></div></article>
 <article class="card" id="p-kpi"><p class="kind">Signal Iduna Gruppe</p><h3>Kennzahlen für das Output-Reporting</h3><p>Ich habe ein Kennzahlensystem für Volumen, Kanäle, Digitalisierungsquote und Kosten entworfen und dazu ein Dashboard gebaut. Ein Fachkonzept beschreibt, wie die Daten über REST-APIs bereitgestellt werden.</p><ul class="stack"><li>Power BI</li><li>REST-API</li><li>Fachkonzept</li></ul></article>
-<article class="card" id="p-celonis"><p class="kind">Celonis Academy, Kurs an der TU Dortmund</p><h3>Process Mining mit Celonis</h3><p>Fallstudie zum Bestellprozess einer Pizzeria, von der Bestellung bis zur Zahlung. Die Übungsdaten umfassen 1.826 Bestellungen und zeigen 207 verschiedene Abläufe. So wird sichtbar, wo der Prozess Zeit und Geld verliert.</p><ul class="stack"><li>Celonis</li><li>Process Mining</li><li>Order-to-Cash</li></ul></article>
+<article class="card" id="p-celonis"><p class="kind">Celonis Academy, Kurs an der TU Dortmund</p><h3>Process Mining mit Celonis</h3><p>Fallstudie zum Bestellprozess einer Pizzeria, von der Bestellung bis zur Zahlung. Die Übungsdaten umfassen 1.826 Bestellungen und zeigen 207 verschiedene Abläufe. So wird sichtbar, wo der Prozess Zeit und Geld verliert.</p><ul class="stack"><li>Celonis</li><li>Process Mining</li><li>Order-to-Cash</li></ul><div class="see"><a href="#celonis">Prozess live ansehen ↓</a></div></article>
 <article class="card" id="p-master"><p class="kind">Masterarbeit, TU Dortmund, in Vorbereitung</p><h3>Was Unternehmen für verantwortungsvolle KI brauchen</h3><p>Seit 2025 verlangt die EU-KI-Verordnung, dass Beschäftigte ausreichend KI-Kompetenz haben. Mit Experteninterviews untersuche ich, was Unternehmen dafür fehlt. Ergebnis soll ein Anforderungskatalog für Großunternehmen und Mittelstand sein.</p><ul class="stack"><li>EU-KI-Verordnung</li><li>Experteninterviews</li><li>KI-Kompetenz</li></ul></article>
 <article class="card" id="p-mbse"><p class="kind">Bachelorarbeit, TU Braunschweig</p><h3>Innenräume autonomer Fahrzeuge modular aufbauen</h3><p>Ziel war eine Methode, die bei der Entscheidung hilft, wie man den Innenraum sinnvoll in Module aufteilt. Es geht um autonome Fahrzeuge, die sich auch nach der Produktion an ihren Einsatz anpassen lassen, zum Beispiel für Personen oder Güter.</p><ul class="stack"><li>MBSE</li><li>Systems Engineering</li><li>Modularisierung</li></ul></article>
 </div>
@@ -99,6 +110,15 @@ dialog div{overflow:auto}dialog img{display:block;min-width:900px;width:100%}
 <article class="card"><h3>Prozessmodell</h3><p>Den Ablauf habe ich vor und nach dem Einsatz des Agenten modelliert. Mit angenommenen Zeiten und 1.200 Fällen im Jahr sinkt der Aufwand von 1.320 auf 560 Stunden.</p><ul class="stack"><li>SAP Signavio</li><li>BPMN</li></ul><div class="see"><button type="button" data-img="ist-prozess" data-alt="Ist-Prozess: Fehler melden, ähnliche Fälle suchen, Entscheidung treffen, Fall dokumentieren">Ist-Prozess ↗</button><button type="button" data-img="soll-prozess" data-alt="Soll-Prozess: Der KI-Agent sucht ähnliche Fälle und schätzt ein, das Qualitätsmanagement gibt frei oder entscheidet selbst, der Agent dokumentiert">Soll-Prozess ↗</button></div></article>
 <article class="card"><h3>Test und Dashboard</h3><p>Von 50 Testmeldungen sind 44 ausgewertet. Bei den 36 klaren Fällen stimmte die Fehlerart immer, der Vorschlag 35-mal. Seine eigene Sicherheit schätzte der Agent in sieben klaren Fällen falsch ein.</p><ul class="stack"><li>Power BI</li><li>Excel</li></ul><div class="see"><button type="button" data-img="dashboard" data-alt="Power-BI-Dashboard mit Status der 50 Testfälle, Ergebnis je Prüfmerkmal und Liste der Abweichungen">Dashboard ↗</button></div></article>
 </div></div></section>
+
+<section class="hero case" id="celonis"><div class="w"><p class="kind">Process Mining mit Celonis, Fallstudie</p><h2>Warum kommt die Pizza zu spät?</h2>
+<p class="lead">Eine Pizzeria bekommt schlechte Bewertungen und kennt den Grund nicht. Die Zeitstempel jeder Bestellung zeigen, wie der Prozess wirklich läuft und wo er Zeit verliert.</p>
+<ul class="facts"><li><b>1.826</b>Bestellungen</li><li><b>15.809</b>Ereignisse mit Zeitstempel</li><li><b>207</b>verschiedene Abläufe</li></ul>
+<div class="tabs" id="mtabs" role="group" aria-label="Ablauf auswählen"></div>
+<div class="map"><svg id="map" role="img"></svg><div class="read" aria-live="polite"><div><b id="r1"></b><span id="l1"></span></div><div><b id="r2"></b><span id="l2"></span></div><div><b id="r3"></b><span id="l3"></span></div><p id="r4"></p></div></div>
+<div class="finds"><article><h3>Fast jede dritte gelieferte Pizza wird zweimal gebacken</h3><dl><dt>Bis zur Ankunft, einmal gebacken</dt><dd><i style="width:43%"></i>26 Min.</dd><dt>Bis zur Ankunft, zweimal gebacken</dt><dd class="hot"><i style="width:70%"></i>42 Min.</dd></dl><p>Bei 408 von 1.396 Lieferungen beginnt die Zubereitung von vorn. Die Zufriedenheit fällt dabei von 2,1 auf 1,5 von 5 Punkten.</p><p class="idea"><b>Ansatz:</b> Ursachen der zweiten Zubereitung erfassen und dort zuerst ansetzen.</p></article><article><h3>Nach einem Rückruf sind Kunden unzufriedener</h3><dl><dt>Zufriedenheit ohne Rückruf*</dt><dd><i style="width:70%"></i>2,5 von 5</dd><dt>Zufriedenheit mit Rückruf</dt><dd class="hot"><i style="width:31%"></i>1,1 von 5</dd></dl><p>Bei 258 von 1.117 Telefonbestellungen ruft die Pizzeria noch einmal an. Ihre Zufriedenheit ist weniger als halb so hoch.</p><p class="idea"><b>Ansatz:</b> Bestellung am Telefon wiederholen und bestätigen, bevor die Küche beginnt.</p></article><article><h3>Die längste Wartezeit kommt nach der Lieferung</h3><dl><dt>Backen</dt><dd><i style="width:26%"></i>7 Min.</dd><dt>Von der Ankunft bis zur Zahlung</dt><dd class="hot"><i style="width:70%"></i>20 Min.</dd></dl><p>Zwischen Ankunft und Zahlung liegen im Mittel 20 Minuten. Das ist mehr als jeder andere Schritt.</p><p class="idea"><b>Ansatz:</b> Zahlung schon bei der Bestellung anbieten.</p></article></div>
+<p class="note">Übungsdaten der Celonis Academy, kein echtes Unternehmen. Eigene Darstellung, kein Celonis-Screenshot. Die Karte zeigt die wichtigsten Übergänge, die Punkte laufen im Zeitraffer mit den mittleren Zeiten aus den Daten. *Telefonbestellungen ohne Rückruf und ohne zweites Backen.<br>Nachweise: <a href="https://www.credly.com/badges/c32adaa0-ba58-49ca-b188-315e1101c2ee" target="_blank" rel="noopener">Process Intelligence Fundamentals ↗</a> · <a href="https://www.credly.com/badges/dcb41608-2613-4ea5-8b70-70dc93de065b" target="_blank" rel="noopener">Build Views ↗</a></p>
+</div></section>
 
 <section class="band" id="ueber"><div class="w split"><h2>Über mich</h2><div class="right intro"><p>Ich begleite Prozesse von der ersten Anforderung bis zur getesteten Lösung. Ich nehme Abläufe auf, finde heraus, wo Zeit und Geld verloren gehen, und lege mit Fachbereich und IT fest, was eine Lösung leisten muss. Je nach Aufgabe reicht ein besserer Ablauf, ein Dashboard oder eine Schnittstelle, manchmal lohnt sich ein KI-Agent. Beim Einsatz von KI achte ich darauf, dass Ergebnisse überprüfbar sind und der Mensch die Entscheidung behält. Ob sich eine Lösung rechnet, zeige ich mit Kennzahlen und einem Business Case. Neue Werkzeuge probiere ich früh selbst aus.</p></div></div></section>
 
@@ -139,4 +159,57 @@ show();timer=setTimeout(tick,2200);
 const d=$('dialog'),g=d.querySelector('img');
 for(const b of document.querySelectorAll('[data-img]'))b.onclick=()=>{g.src='bilder/'+b.dataset.img+'.png';g.alt=b.dataset.alt;d.showModal()};
 d.onclick=e=>{if(e.target===d||e.target.tagName==='BUTTON')d.close()};
+}</script>
+<script>{
+// Celonis-Fallstudie: Prozesskarte. Alle Zahlen stammen aus den Übungstabellen der Celonis Academy.
+const $=s=>document.querySelector(s),svg=$('#map'),NS='http://www.w3.org/2000/svg';
+// Station: [Name, Anzahl Ereignisse, Position im Ablauf, Reihe]
+const N={web:['Website','322',0,-1],tel:['Telefon','1.117',0,0],shop:['Theke','387',0,1],call:['Rückruf','430',1,-1],prep:['Vorbereiten','2.492',1,0],bake:['Backen','2.234',2,0],ready:['Fertig','2.105',3,0],route:['Route planen','1.396',4,0],go:['Losfahren','1.396',5,0],arr:['Ankunft','1.396',6,0],pay:['Zahlung','1.719',7,0]};
+// Übergang: [von, nach, Anzahl, Bogenhöhe (negativ oben, positiv unten, 0 gerade)]
+const E=[['prep','bake',1844,0],['bake','ready',1715,0],['arr','pay',1252,0],['go','arr',1203,0],['ready','route',1152,0],['route','go',1147,0],['tel','prep',943,0],['call','prep',361,0],['shop','prep',339,0],['ready','pay',293,-135],['ready','prep',274,105],['bake','prep',248,50],['prep','call',235,0],['prep','ready',209,-62],['ready','go',179,-62],['web','call',163,0],['web','prep',162,0],['route','arr',159,48],['bake','route',109,-92],['ready','bake',108,42]];
+// Ablauf: Anzahl und Schritte mit mittleren Minuten bis zum nächsten Schritt
+const V={norm:[347,'tel 1.6 prep 4 bake 6.3 ready 2.6 route 2.7 go 4.8 arr 19.8 pay 0'],shop:[254,'shop 1.6 prep 3.9 bake 6.8 ready .6 pay 0'],twice:[171,'tel 1.7 prep 3.8 bake 11.5 ready 4.9 prep 4.1 bake 6.9 ready 3.9 route 2.8 go 4.9 arr 21 pay 0'],call:[154,'tel 1.8 prep 4.7 call 3.7 prep 3.6 bake 6.6 ready 2.5 route 2.7 go 4.7 arr 18.2 pay 0'],w1:[60,'web 12 call 3.5 prep 3.9 bake 7.5 ready 2.8 route 3 go 4.7 arr 18.2 pay 0'],w2:[43,'web 12.7 prep 4.1 bake 6.1 prep 3.9 bake 7 ready 2.8 route 2.9 go 4.2 arr 17.5 pay 0'],w3:[29,'web 19.1 prep 3.6 bake 7.4 ready 2.7 route 2.6 go 5.2 arr 0']};
+for(const k in V){const a=V[k][1].split(' ');V[k]={n:V[k][0],s:a.filter((_,i)=>i%2===0),m:a.filter((_,i)=>i%2).map(Number)}}
+const HOT={twice:['ready-prep'],call:['prep-call','call-prep']};
+const TABS=[['all','Alle Abläufe','41 Min.','im Schnitt','207','Abläufe','2,3 / 5','Zufriedenheit','So verzweigt ist der Prozess in Wirklichkeit. Je dicker die Linie, desto mehr Bestellungen nehmen diesen Weg.'],
+['norm','Normalfall','42 Min.','im Schnitt','19 %','der Bestellungen','2,5 / 5','Zufriedenheit','Telefonbestellung ohne Umwege. Das ist der häufigste Ablauf, und trotzdem nimmt ihn nur jede fünfte Bestellung.'],
+['twice','Doppelt gebacken','65 Min.','im Schnitt','9 %','der Bestellungen','1,2 / 5','Zufriedenheit','Nach dem ersten Backen beginnt die Zubereitung von vorn. Das kostet 24 Minuten mehr als der Normalfall.'],
+['call','Rückruf','48 Min.','im Schnitt','8 %','der Bestellungen','1,0 / 5','Zufriedenheit','Die Küche hat schon begonnen, dann muss der Kunde angerufen werden. Danach startet die Vorbereitung neu.'],
+['shop','Theke','13 Min.','im Schnitt','14 %','der Bestellungen','3,7 / 5','Zufriedenheit','Ohne Lieferung ist der Prozess kurz und die Kunden sind am zufriedensten. Zweimal gebacken wird hier nie.']];
+let view='all',run=!matchMedia('(prefers-reduced-motion:reduce)').matches,seen=false,clock=30,last=0,raf=0,tall=null,paths={},dots=[];
+const mk=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.append(e);return e};
+const draw=()=>{const t=svg.clientWidth<700;if(t===tall)return;tall=t;svg.textContent='';paths={};
+ svg.setAttribute('viewBox',t?'0 0 360 752':'-16 0 1212 400');
+ const hu=t?23:57,hv=t?52:25,gap=t?95:151,row=t?122:132,xy=(u,v)=>t?`${180+v} ${42+u}`:`${61+u} ${200+v}`,k=t?.62:1;
+ const defs=mk('defs',{},svg);for(const [id,c] of [['ma','#5fa9ad'],['mh','#ffa285']]){const m=mk('marker',{id,viewBox:'0 0 8 8',refX:7,refY:4,markerWidth:9,markerHeight:9,markerUnits:'userSpaceOnUse',orient:'auto'},defs);mk('path',{d:'M0 0L8 4L0 8z',fill:c},m)}
+ for(const [a,b,n,h] of E){const [,,ua,va]=N[a],[,,ub,vb]=N[b],A=ua*gap,B=ub*gap,P=va*row,Q=vb*row;let d;
+  if(h){const s=Math.sign(h),o=B>A?14:-14,q=t?.55:1,y=s*hv,c=s*hv+h*1.33*k;d=`M${xy(A+o*q,y)}C${xy(A+o*q,c)} ${xy(B-o*q,c)} ${xy(B-o*q,y)}`}
+  else if(ua===ub){const o=(a==='prep'?1:-1)*(t?9:16),s=Math.sign(Q-P);d=`M${xy(A+o,P+s*hv)}L${xy(B+o,Q-s*hv)}`}
+  else{const x=A+hu,y=B-hu,m=(x+y)/2;d=`M${xy(x,P)}C${xy(m,P)} ${xy(m,Q)} ${xy(y,Q)}`}
+  const e=mk('path',{class:'e',d,'stroke-width':(1+Math.sqrt(n)/7).toFixed(1)},svg);paths[a+'-'+b]={e,l:e.getTotalLength()}}
+ for(const id in N){const [name,n,u,v]=N[id],[x,y]=xy(u*gap,v*row).split(' ').map(Number),g=mk('g',{class:'n','data-n':id},svg),w=t?104:114,h=t?46:50;
+  mk('rect',{x:x-w/2,y:y-h/2,width:w,height:h,rx:6},g);mk('text',{x,y:y-3},g).textContent=name;mk('text',{x,y:y+15,class:'c'},g).textContent=n+'×'}
+ pick(view)};
+const pick=v=>{view=v;const all=v==='all',T=TABS.find(t=>t[0]===v),p=V[v],hot=HOT[v]||[],on=all?null:new Set(p.s.slice(1).map((x,i)=>p.s[i]+'-'+x));
+ for(const k in paths){const c=paths[k].e.classList,h=hot.includes(k);c.toggle('off',!all&&!on.has(k));c.toggle('hot',h);paths[k].e.setAttribute('marker-end',`url(#${h?'mh':'ma'})`)}
+ for(const g of svg.querySelectorAll('.n')){const id=g.dataset.n,c=all?0:p.s.filter(x=>x===id).length;g.classList.toggle('off',!all&&!c);g.classList.toggle('hot',c>1||(v==='call'&&id==='call'));g.querySelector('.c').textContent=all||!c?N[id][1]+'×':c+'×'+(c>1?' pro Pizza':'')}
+ ['r1','l1','r2','l2','r3','l3','r4'].forEach((id,i)=>$('#'+id).textContent=T[i+2]);
+ svg.setAttribute('aria-label',all?'Prozesskarte mit allen wichtigen Übergängen von der Bestellung bis zur Zahlung':T[1]+': '+p.s.map(x=>N[x][0]).join(', dann '));
+ for(const b of document.querySelectorAll('#mtabs [data-v]'))b.setAttribute('aria-pressed',b.dataset.v===v);
+ dots.forEach(d=>d.c.remove());dots=[];
+ const add=(k,at,sum)=>dots.push({p:V[k],at,sum,h:HOT[k]||[],c:mk('circle',{class:'t',r:all?4:6},svg)});
+ const len=k=>V[k].m.reduce((a,b)=>a+b,0);
+ if(all)for(const k in V){const n=Math.max(2,Math.round(V[k].n/22)),L=len(k);for(let i=0;i<n;i++)add(k,(i+k.length*.13)*L/n,L)}
+ else{const L=len(v),n=Math.max(2,Math.round(L/11));for(let i=0;i<n;i++)add(v,i*L/n,L)}
+ place()};
+const place=()=>{for(const d of dots){let r=(clock+d.at)%d.sum,i=0;while(i<d.p.m.length-2&&r>=d.p.m[i])r-=d.p.m[i++];
+ const k=d.p.s[i]+'-'+d.p.s[i+1],e=paths[k],q=e.e.getPointAtLength(e.l*Math.min(1,r/(d.p.m[i]||1)));
+ d.c.setAttribute('cx',q.x);d.c.setAttribute('cy',q.y);d.c.classList.toggle('hot',d.h.includes(k))}};
+const step=now=>{clock+=Math.min(60,now-last)/1000*4;last=now;place();raf=run&&seen?requestAnimationFrame(step):0};
+const go=()=>{if(run&&seen&&!raf){last=performance.now();raf=requestAnimationFrame(step)}};
+$('#mtabs').innerHTML=TABS.map(t=>`<button type="button" data-v="${t[0]}">${t[1]}</button>`).join('')+'<button type="button" id="mplay"></button>';
+const pl=$('#mplay'),lab=()=>{pl.textContent=run?'II':'▶';pl.setAttribute('aria-label',run?'Animation anhalten':'Animation starten')};
+$('#mtabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b===pl){run=!run;lab();go()}else pick(b.dataset.v)};
+lab();draw();new ResizeObserver(draw).observe(svg);
+new IntersectionObserver(([e])=>{seen=e.isIntersecting;go()}).observe(svg);
 }</script></body></html>
